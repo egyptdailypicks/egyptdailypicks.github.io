@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://egyptdailypicks.github.io/sitemap.xml
